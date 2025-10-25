@@ -1,0 +1,41 @@
+{
+    "recommendations": [
+        "ms-vscode.vscode-json",
+        "ms-vscode.vscode-html",
+        "ms-vscode.vscode-css",
+        "ms-vscode.vscode-javascript",
+        "ms-vscode.vscode-typescript",
+        "ritwickdey.liveserver",
+        "formulahendry.auto-rename-tag",
+        "formulahendry.auto-close-tag",
+        "christian-kohler.path-intellisense",
+        "ms-vscode.vscode-typescript-next",
+        "bradlc.vscode-tailwindcss",
+        "esbenp.prettier-vscode",
+        "ms-vscode.vscode-eslint",
+        "ms-vscode.vscode-javascript-type-checker",
+        "ms-vscode.vscode-css-formatter",
+        "ms-vscode.vscode-html-css",
+        "ms-vscode.vscode-json-editor",
+        "ms-vscode.vscode-markdown",
+        "ms-vscode.vscode-markdown-math",
+        "ms-vscode.vscode-markdown-notebook",
+        "ms-vscode.vscode-markdown-preview",
+        "ms-vscode.vscode-markdown-syntax-highlighting",
+        "ms-vscode.vscode-markdown-toc",
+        "ms-vscode.vscode-markdown-word-count",
+        "ms-vscode.vscode-markdown-yaml",
+        "ms-vscode.vscode-markdown-zh-cn",
+        "ms-vscode.vscode-markdown-zip",
+        "ms-vscode.vscode-markdown-zip-preview",
+        "ms-vscode.vscode-markdown-zip-syntax-highlighting",
+        "ms-vscode.vscode-markdown-zip-toc",
+        "ms-vscode.vscode-markdown-zip-word-count",
+        "ms-vscode.vscode-markdown-zip-yaml",
+        "ms-vscode.vscode-markdown-zip-zh-cn"
+    ],
+    "unwantedRecommendations": [
+        "ms-vscode.vscode-typescript",
+        "ms-vscode.vscode-javascript-type-checker"
+    ]
+}

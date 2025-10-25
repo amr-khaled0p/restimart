@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - مطعمك</title>
+    
+    <!-- ربط ملفات التنسيق (العام والخاص بالصفحة) -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="auth.css">
+
+    <!-- ربط الخط العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- شريط التنقل (Navbar) - نفسه الموجود في كل الصفحات -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>مطعمك</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="menu.html">القائمة</a></li>
+                <li><a href="order.html">الطلبات</a></li>
+                <li><a href="#">اتصل بنا</a></li>
+                <li><a href="login.html" class="btn-login active">تسجيل الدخول</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- قسم تسجيل الدخول وإنشاء الحساب -->
+    <section class="auth-section">
+        <div class="auth-container">
+
+            <!-- نموذج تسجيل الدخول (يظهر أولاً) -->
+            <div id="login-form" class="auth-form active">
+                <form>
+                    <h2>تسجيل الدخول</h2>
+                    <div class="form-group">
+                        <label for="login-email">البريد الإلكتروني</label>
+                        <input type="email" id="login-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">كلمة المرور</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+                    <button type="submit" class="btn-primary full-width">دخول</button>
+                    <p class="auth-switch">
+                        ليس لديك حساب؟ <a href="#" onclick="showRegisterForm(); return false;">أنشئ حساباً جديداً</a>
+                    </p>
+                </form>
+            </div>
+
+            <!-- نموذج إنشاء حساب (مخفي) -->
+            <div id="register-form" class="auth-form">
+                <form>
+                    <h2>إنشاء حساب جديد</h2>
+                    <div class="form-group">
+                        <label for="register-name">الاسم الكامل</label>
+                        <input type="text" id="register-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-email">البريد الإلكتروني</label>
+                        <input type="email" id="register-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-phone">رقم الهاتف</label>
+                        <input type="tel" id="register-phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-password">كلمة المرور</label>
+                        <input type="password" id="register-password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-confirm-password">تأكيد كلمة المرور</label>
+                        <input type="password" id="register-confirm-password" required>
+                    </div>
+                    <button type="submit" class="btn-primary full-width">إنشاء حساب</button>
+                    <p class="auth-switch">
+                        لديك حساب بالفعل؟ <a href="#" onclick="showLoginForm(); return false;">سجل الدخول</a>
+                    </p>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ربط ملف الجافا سكريبت الخاص بالوظائف -->
+    <script src="auth.js"></script>
+
+</body>
+</html>

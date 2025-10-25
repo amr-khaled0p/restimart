@@ -1,0 +1,136 @@
+/* تنسيقات الطباعة */
+
+@media print {
+    /* إخفاء العناصر غير الضرورية للطباعة */
+    .navbar,
+    .footer,
+    .cart-icon,
+    .btn,
+    .no-print {
+        display: none !important;
+    }
+    
+    /* تنسيقات الصفحة */
+    body {
+        font-size: 12pt;
+        line-height: 1.4;
+        color: black;
+        background: white;
+    }
+    
+    .container {
+        max-width: 100%;
+        padding: 0;
+    }
+    
+    /* عناوين الطباعة */
+    h1, h2, h3, h4, h5, h6 {
+        color: black;
+        page-break-after: avoid;
+        page-break-inside: avoid;
+    }
+    
+    h1 {
+        font-size: 24pt;
+        margin-bottom: 20pt;
+    }
+    
+    h2 {
+        font-size: 20pt;
+        margin-top: 20pt;
+        margin-bottom: 15pt;
+    }
+    
+    h3 {
+        font-size: 16pt;
+        margin-top: 15pt;
+        margin-bottom: 10pt;
+    }
+    
+    /* فقرات الطباعة */
+    p {
+        margin-bottom: 10pt;
+        orphans: 3;
+        widows: 3;
+    }
+    
+    /* قوائم الطباعة */
+    ul, ol {
+        margin-bottom: 10pt;
+    }
+    
+    li {
+        margin-bottom: 5pt;
+    }
+    
+    /* جداول الطباعة */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 15pt;
+        page-break-inside: auto;
+    }
+    
+    table th,
+    table td {
+        border: 1pt solid #666;
+        padding: 8pt;
+        text-align: left;
+    }
+    
+    table th {
+        background-color: #f0f0f0;
+        font-weight: bold;
+    }
+    
+    table tr {
+        page-break-inside: avoid;
+        page-break-after: auto;
+    }
+    
+    /* صور الطباعة */
+    img {
+        max-width: 100% !important;
+        height: auto !important;
+    }
+    
+    /* منع فصل العناصر */
+    .no-break {
+        page-break-inside: avoid;
+    }
+    
+    /* فواصل الصفحات */
+    .page-break {
+        page-break-before: always;
+    }
+    
+    /* توقيع الطباعة */
+    .print-footer {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        text-align: center;
+        font-size: 10pt;
+        color: #666;
+        border-top: 1pt solid #ccc;
+        padding-top: 5pt;
+    }
+    
+    /* إزالة الخلفيات الملونة */
+    * {
+        background: transparent !important;
+        color: black !important;
+        box-shadow: none !important;
+        text-shadow: none !important;
+    }
+    
+    /* روابط الطباعة */
+    a[href]:after {
+        content: " (" attr(href) ")";
+        font-size: 10pt;
+    }
+    
+    a[href^="#"]:after {
+        content: "";
+    }
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قائمة الطعام - مطعمك</title>
+    
+    <!-- ربط ملفات التنسيق -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+
+    <!-- ربط الخط العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- أيقونات Font Awesome (لزر الإضافة للعربة) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- شريط التنقل (Navbar) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>مطعمك</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="menu.html" class="active">القائمة</a></li>
+                <li><a href="order.html">الطلبات</a></li>
+                <li><a href="#">اتصل بنا</a></li>
+                <li><a href="login.html" class="btn-login">تسجيل الدخول</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- قسم القائمة -->
+    <section class="menu-section">
+        <div class="container">
+            <h2 class="section-title">قائمة طعامنا</h2>
+            
+            <!-- أزرار الفلترة -->
+            <div class="menu-filters">
+                <button class="filter-btn active" onclick="filterMenu('all')">الكل</button>
+                <button class="filter-btn" onclick="filterMenu('main')">أطباق رئيسية</button>
+                <button class="filter-btn" onclick="filterMenu('appetizer')">مقبلات</button>
+                <button class="filter-btn" onclick="filterMenu('dessert')">حلويات</button>
+                <button class="filter-btn" onclick="filterMenu('drinks')">مشروبات</button>
+            </div>
+
+            <!-- شبكة عرض الأطباق -->
+            <div class="menu-grid">
+                <!-- طبق 1 (رئيسي) -->
+                <div class="menu-item" data-category="main">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600" alt="بيتزا">
+                        <button class="add-to-cart" onclick="addToCart('بيتزا مارجريتا', 150)"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="item-details">
+                        <h3>بيتزا مارجريتا</h3>
+                        <p>عجينة طازجة مع صلصة الطماطم وجبنة الموزاريلا.</p>
+                        <div class="item-price"><span>150 جنيه</span></div>
+                    </div>
+                </div>
+                <!-- طبق 2 (مقبلات) -->
+                <div class="menu-item" data-category="appetizer">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600" alt="سلطة">
+                        <button class="add-to-cart" onclick="addToCart('سلطة سيزر', 75)"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="item-details">
+                        <h3>سلطة سيزر</h3>
+                        <p>خس طازج مع قطع الدجاج المشوي والخبز المحمص.</p>
+                        <div class="item-price"><span>75 جنيه</span></div>
+                    </div>
+                </div>
+                <!-- طبق 3 (حلويات) -->
+                <div class="menu-item" data-category="dessert">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600" alt="بان كيك">
+                        <button class="add-to-cart" onclick="addToCart('بان كيك بالعسل', 90)"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="item-details">
+                        <h3>بان كيك بالعسل</h3>
+                        <p>طبقات من البان كيك الشهي مع الفواكه والعسل.</p>
+                        <div class="item-price"><span>90 جنيه</span></div>
+                    </div>
+                </div>
+                <!-- طبق 4 (رئيسي) -->
+                <div class="menu-item" data-category="main">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600" alt="باستا">
+                        <button class="add-to-cart" onclick="addToCart('باستا الفريدو', 180)"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="item-details">
+                        <h3>باستا الفريدو</h3>
+                        <p>باستا بصلصة الكريمة البيضاء الغنية مع الدجاج والفطر.</p>
+                        <div class="item-price"><span>180 جنيه</span></div>
+                    </div>
+                </div>
+                 <!-- طبق 5 (مشروبات) -->
+                 <div class="menu-item" data-category="drinks">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1551024709-8f23eda2c5a5?w=600" alt="عصير">
+                        <button class="add-to-cart" onclick="addToCart('عصير ليمون نعناع', 45)"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                    <div class="item-details">
+                        <h3>عصير ليمون نعناع</h3>
+                        <p>عصير منعش ومثالي لأي وقت.</p>
+                        <div class="item-price"><span>45 جنيه</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- أيقونة عربة التسوق -->
+    <div class="cart-icon" id="cart-icon">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count" id="cart-count">0</span>
+    </div>
+
+    <!-- ربط ملف الجافا سكريبت الخاص بالقائمة -->
+    <script src="menu.js"></script>
+    
+</body>
+</html>

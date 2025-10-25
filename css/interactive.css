@@ -1,0 +1,567 @@
+/* ملف تنسيقات العناصر التفاعلية */
+
+/* أزرار التفاعل */
+.interactive-btn {
+    position: relative;
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    overflow: hidden;
+    outline: none;
+}
+
+.interactive-btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.interactive-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(231, 76, 60, 0.3);
+}
+
+.interactive-btn:active {
+    transform: translateY(0);
+}
+
+.interactive-btn:active::before {
+    width: 300px;
+    height: 300px;
+}
+
+.interactive-btn:focus {
+    outline: 2px solid #e74c3c;
+    outline-offset: 2px;
+}
+
+/* أزرار متعددة الألوان */
+.btn-primary-interactive {
+    background: linear-gradient(45deg, #e74c3c, #c0392b);
+    color: white;
+    border: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary-interactive::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -60%;
+    width: 20px;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: rotate(30deg);
+    transition: all 0.8s;
+}
+
+.btn-primary-interactive:hover::after {
+    left: 120%;
+}
+
+.btn-secondary-interactive {
+    background: linear-gradient(45deg, #3498db, #2980b9);
+    color: white;
+    border: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-secondary-interactive::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -60%;
+    width: 20px;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: rotate(30deg);
+    transition: all 0.8s;
+}
+
+.btn-secondary-interactive:hover::after {
+    left: 120%;
+}
+
+/* عناصر القائمة التفاعلية */
+.interactive-menu-item {
+    padding: 15px 20px;
+    background: white;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.interactive-menu-item:hover {
+    transform: translateX(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.interactive-menu-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: #e74c3c;
+    transform: scaleY(0);
+    transition: transform 0.3s ease;
+}
+
+.interactive-menu-item:hover::before {
+    transform: scaleY(1);
+}
+
+/* بطاقات التفاعل */
+.interactive-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+}
+
+.interactive-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.interactive-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #e74c3c, #3498db);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.interactive-card:hover::before {
+    transform: scaleX(1);
+}
+
+/* عناصر النموذج التفاعلية */
+.interactive-input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background: white;
+}
+
+.interactive-input:focus {
+    border-color: #e74c3c;
+    box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+    outline: none;
+    transform: translateY(-2px);
+}
+
+.interactive-input:hover {
+    border-color: #bdbdbd;
+}
+
+.interactive-input::placeholder {
+    color: #9e9e9e;
+}
+
+/* مربعات الاختيار التفاعلية */
+.interactive-checkbox {
+    position: relative;
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.interactive-checkbox input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.interactive-checkbox .checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 24px;
+    width: 24px;
+    background-color: #fff;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.interactive-checkbox:hover input ~ .checkmark {
+    border-color: #e74c3c;
+}
+
+.interactive-checkbox input:checked ~ .checkmark {
+    background-color: #e74c3c;
+    border-color: #e74c3c;
+}
+
+.interactive-checkbox .checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.interactive-checkbox input:checked ~ .checkmark:after {
+    display: block;
+}
+
+.interactive-checkbox .checkmark:after {
+    left: 7px;
+    top: 3px;
+    width: 6px;
+    height: 12px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+/* أزرار التمرير */
+.interactive-slider {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 8px;
+    border-radius: 4px;
+    background: #e0e0e0;
+    outline: none;
+}
+
+.interactive-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #e74c3c;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.interactive-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+    background: #c0392b;
+}
+
+.interactive-slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #e74c3c;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.interactive-slider::-moz-range-thumb:hover {
+    transform: scale(1.2);
+    background: #c0392b;
+}
+
+/* عناصر التبويب التفاعلية */
+.interactive-tabs {
+    display: flex;
+    border-bottom: 2px solid #e0e0e0;
+    margin-bottom: 20px;
+}
+
+.interactive-tab {
+    padding: 12px 24px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    font-weight: 500;
+}
+
+.interactive-tab:hover {
+    color: #e74c3c;
+}
+
+.interactive-tab.active {
+    color: #e74c3c;
+}
+
+.interactive-tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #e74c3c;
+    border-radius: 2px 2px 0 0;
+}
+
+/* عناصر التوسع التفاعلية */
+.interactive-accordion {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.interactive-accordion-header {
+    padding: 16px 20px;
+    background: #f8f9fa;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.interactive-accordion-header:hover {
+    background: #e9ecef;
+}
+
+.interactive-accordion-header::after {
+    content: '+';
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.interactive-accordion.active .interactive-accordion-header::after {
+    content: '−';
+}
+
+.interactive-accordion-content {
+    padding: 0 20px;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    background: white;
+}
+
+.interactive-accordion.active .interactive-accordion-content {
+    padding: 20px;
+    max-height: 500px;
+}
+
+/* عناصر التحميل التفاعلية */
+.interactive-loader {
+    display: inline-block;
+    position: relative;
+    width: 80px;
+    height: 80px;
+}
+
+.interactive-loader div {
+    position: absolute;
+    border: 4px solid #e74c3c;
+    opacity: 1;
+    border-radius: 50%;
+    animation: lds-ripple 1s cubic-bezier(0, 0.2, 0.8, 1) infinite;
+}
+
+.interactive-loader div:nth-child(2) {
+    animation-delay: -0.5s;
+}
+
+@keyframes lds-ripple {
+    0% {
+        top: 36px;
+        left: 36px;
+        width: 0;
+        height: 0;
+        opacity: 1;
+    }
+    100% {
+        top: 0px;
+        left: 0px;
+        width: 72px;
+        height: 72px;
+        opacity: 0;
+    }
+}
+
+/* عناصر التنبيه التفاعلية */
+.interactive-alert {
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.interactive-alert::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: #e74c3c;
+}
+
+.interactive-alert:hover {
+    transform: translateX(-5px);
+}
+
+.interactive-alert .close-btn {
+    margin-left: auto;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #666;
+    transition: color 0.3s ease;
+}
+
+.interactive-alert .close-btn:hover {
+    color: #e74c3c;
+}
+
+/* عناصر التمرير العرضي */
+.interactive-scrollbar::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.interactive-scrollbar::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.interactive-scrollbar::-webkit-scrollbar-thumb {
+    background: #e74c3c;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+}
+
+.interactive-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #c0392b;
+}
+
+/* عناصر التمرير العرضي للأفقي */
+.interactive-scrollbar-horizontal::-webkit-scrollbar {
+    height: 8px;
+}
+
+.interactive-scrollbar-horizontal::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.interactive-scrollbar-horizontal::-webkit-scrollbar-thumb {
+    background: #e74c3c;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+}
+
+.interactive-scrollbar-horizontal::-webkit-scrollbar-thumb:hover {
+    background: #c0392b;
+}
+
+/* عناصر التفاعل مع المؤشر */
+.interactive-hover {
+    transition: all 0.3s ease;
+}
+
+.interactive-hover:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* عناصر التفاعل مع النقر */
+.interactive-click {
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.interactive-click:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* عناصر التفاعل مع التركيز */
+.interactive-focus {
+    transition: all 0.3s ease;
+}
+
+.interactive-focus:focus {
+    outline: 2px solid #e74c3c;
+    outline-offset: 2px;
+    transform: scale(1.02);
+}
+
+/* عناصر التفاعل مع السحب والإسقاط */
+.interactive-draggable {
+    cursor: move;
+    user-select: none;
+    transition: all 0.3s ease;
+}
+
+.interactive-draggable:active {
+    opacity: 0.8;
+    transform: rotate(5deg);
+}
+
+.interactive-droppable {
+    border: 2px dashed #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.interactive-droppable.active {
+    border-color: #e74c3c;
+    background-color: rgba(231, 76, 60, 0.1);
+}
+
+/* عناصر التفاعل مع التمرير */
+.interactive-scroll {
+    scroll-behavior: smooth;
+}
+
+.interactive-scroll::-webkit-scrollbar {
+    width: 6px;
+}
+
+.interactive-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.interactive-scroll::-webkit-scrollbar-thumb {
+    background: rgba(231, 76, 60, 0.5);
+    border-radius: 3px;
+}
+
+.interactive-scroll::-webkit-scrollbar-thumb:hover {
+    background: #e74c3c;
+}

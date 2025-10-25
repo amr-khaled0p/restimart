@@ -1,0 +1,46 @@
+{
+  "name": "restaurant-app",
+  "version": "1.0.0",
+  "description": "تطبيق ويب لإدارة مطعم",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=8080",
+    "build": "mkdir -p dist && cp -r css js assets components *.html dist/",
+    "build:prod": "mkdir -p dist && cp -r css js assets components *.html dist/ && echo 'Production build complete'",
+    "clean": "rm -rf dist",
+    "dev": "live-server --port=3000 --host=localhost",
+    "preview": "live-server dist --port=5000",
+    "lint": "echo 'No linter configured'",
+    "test": "echo 'No tests configured'",
+    "deploy": "echo 'Deployment not configured'"
+  },
+  "keywords": [
+    "restaurant",
+    "food",
+    "delivery",
+    "menu",
+    "order"
+  ],
+  "author": "Restaurant App Team",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/restaurant-app/restaurant-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/restaurant-app/restaurant-app/issues"
+  },
+  "homepage": "https://github.com/restaurant-app/restaurant-app#readme"
+}

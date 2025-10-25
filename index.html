@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعمك - أفضل الأطعمة في المدينة</title>
+    
+    <!-- ربط ملف التنسيقات الرئيسي -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- لجعل الخط العربي يظهر بشكل صحيح -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 1. شريط التنقل (Navbar) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>مطعمك</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">الرئيسية</a></li>
+                <li><a href="menu.html">القائمة</a></li>
+                <li><a href="order.html">الطلبات</a></li>
+                <li><a href="#">اتصل بنا</a></li>
+                <li><a href="login.html" class="btn-login">تسجيل الدخول</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 2. القسم الرئيسي (Hero Section) -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>أفضل الأطعمة والأجواء في المدينة</h1>
+            <p>تجربة طعام لا تنسى تنتظرك.</p>
+            <div class="hero-buttons">
+                <a href="menu.html" class="btn-primary">تصفح القائمة</a>
+                <a href="#" class="btn-secondary">اطلب الآن</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. قسم القائمة المميزة (Featured Menu) -->
+    <section class="featured-menu">
+        <div class="container">
+            <h2 class="section-title">قائمتنا المميزة</h2>
+            <div class="menu-grid">
+                <!-- طبق 1 -->
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600" alt="طبق سلطة">
+                    <h3>سلطة صحية</h3>
+                    <p>مزيج من الخضروات الطازجة مع صلصة الليمون.</p>
+                    <span class="price">75 جنيه</span>
+                </div>
+                <!-- طبق 2 -->
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600" alt="طبق بيتزا">
+                    <h3>بيتزا مارجريتا</h3>
+                    <p>عجينة طازجة مع صلصة الطماطم وجبنة الموزاريلا.</p>
+                    <span class="price">150 جنيه</span>
+                </div>
+                <!-- طبق 3 -->
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600" alt="طبق بان كيك">
+                    <h3>بان كيك بالعسل</h3>
+                    <p>طبقات من البان كيك الشهي مع الفواكه والعسل.</p>
+                    <span class="price">90 جنيه</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. التذييل (Footer) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>مطعمك</h3>
+                    <p>نقدم لكم تجربة فريدة مع أشهى المأكولات المحضرة بحب وشغف.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#">الرئيسية</a></li>
+                        <li><a href="#">القائمة</a></li>
+                        <li><a href="#">الطلبات</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تواصل معنا</h4>
+                    <p>العنوان: 123 شارع النيل، القاهرة</p>
+                    <p>البريد الإلكتروني: contact@restmart.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة © 2025 لمطعمك</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

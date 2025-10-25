@@ -1,0 +1,386 @@
+دليل تطوير تطبيق مطعمك
+هذا الدليل مخصص للمطورين الذين يرغبون في المساهمة في تطوير تطبيق مطعمك أو تعديله.
+
+🛠️ المتطلبات الأساسية
+البرمجيات المطلوبة
+Node.js (>= 14.0.0)
+
+تحقق من الإصدار: node --version
+تحميل: https://nodejs.org/
+npm (>= 6.0.0)
+
+تحقق من الإصدار: npm --version
+Git
+
+تحقق من الإصدار: git --version
+تحميل: https://git-scm.com/
+محرر نصوص (موصى به)
+
+Visual Studio Code
+Sublime Text
+Atom
+المتصفحات المدعومة
+Google Chrome (الأحدث)
+Mozilla Firefox (الأحدث)
+Microsoft Edge (الأحدث)
+Safari (الأحدث)
+📦 التثبيت والتكوين
+استنساخ المستودع
+git clone https://github.com/restaurant-app/restaurant-app.git
+cd restaurant-app
+تثبيت التبعيات
+npm install
+تشغيل الخادم المحلي
+npm start
+التطبيق سيكون متاحًا على: http://localhost:8080
+
+🏗️ هيكل المشروع
+المجلدات الرئيسية
+restaurant-app/
+├── css/                 # ملفات التنسيقات
+├── js/                  # ملفات JavaScript
+├── assets/              # الصور والأصول الثابتة
+├── components/          # المكونات القابلة لإعادة الاستخدام
+├── docs/                # التوثيق
+├── build-tools/         # أدوات البناء والنشر
+├── dist/                # الملفات المنتجة (يتم إنشاؤه تلقائيًا)
+├── .vscode/             # تكوينات VS Code
+└── tests/               # ملفات الاختبار
+هيكل ملفات CSS
+css/
+├── main.css             # التنسيقات الرئيسية
+├── style.css            # التنسيقات الأساسية
+├── components/          # تنسيقات المكونات
+│   ├── buttons.css
+│   ├── forms.css
+│   ├── cards.css
+│   └── navigation.css
+├── pages/               # تنسيقات الصفحات
+│   ├── home.css
+│   ├── menu.css
+│   ├── order.css
+│   └── auth.css
+├── utilities/           # تنسيقات مساعدة
+│   ├── colors.css
+│   ├── spacing.css
+│   └── typography.css
+└── themes/              # الثيمات
+    ├── light.css
+    └── dark.css
+هيكل ملفات JavaScript
+js/
+├── app.js               # ملف JavaScript الرئيسي
+├── main.js              # وظائف الصفحة الرئيسية
+├── components/          # وظائف المكونات
+│   ├── navbar.js
+│   ├── cart.js
+│   └── modal.js
+├── pages/               # وظائف الصفحات
+│   ├── menu.js
+│   ├── order.js
+│   └── auth.js
+├── utils/               # الأدوات المساعدة
+│   ├── helpers.js
+│   ├── validators.js
+│   └── storage.js
+└── services/            # خدمات API
+    ├── api.js
+    └── auth.js
+🧪 تطوير الميزات
+إضافة صفحة جديدة
+إنشاء ملف HTML
+
+touch new-page.html
+إنشاء ملف تنسيقات
+
+touch css/new-page.css
+إنشاء ملف JavaScript
+
+touch js/new-page.js
+تحديث التنقل
+أضف الرابط في index.html:
+
+<li><a href="new-page.html">الصفحة الجديدة</a></li>
+إضافة مكون جديد
+إنشاء ملف المكون
+
+touch components/new-component.html
+إنشاء تنسيقات المكون
+
+touch css/components/new-component.css
+إنشاء وظائف المكون
+
+touch js/components/new-component.js
+إضافة وظيفة جديدة
+إنشاء ملف الوظيفة
+
+touch js/utils/new-function.js
+تصدير الوظيفة
+
+// js/utils/new-function.js
+export function newFunction() {
+  // الكود هنا
+}
+استيراد الوظيفة
+
+// في الملف الذي تريد استخدام الوظيفة فيه
+import { newFunction } from '../utils/new-function.js';
+🎨 إرشادات التنسيقات
+نظام الشبكة
+استخدم نظام الشبكة المبني على CSS Grid و Flexbox:
+
+/* مثال على شبكة متجاوبة */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+نظام الألوان
+استخدم المتغيرات المعرفة مسبقًا:
+
+:root {
+  --primary-color: #e74c3c;
+  --secondary-color: #3498db;
+  --text-color: #333;
+  --bg-color: #fff;
+}
+
+.button {
+  background-color: var(--primary-color);
+  color: var(--bg-color);
+}
+تنسيقات الطباعة
+أضف تنسيقات الطباعة في ملف منفصل:
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  body {
+    font-size: 12pt;
+    color: black;
+  }
+}
+📱 إرشادات الاستجابة
+نقاط الكسر
+/* أجهزة الجوال الصغيرة */
+@media (max-width: 575.98px) {
+  .container {
+    padding: 0 15px;
+  }
+}
+
+/* الأجهزة اللوحية */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* الأجهزة الكبيرة */
+@media (min-width: 992px) {
+  .container {
+    max-width: 1200px;
+  }
+}
+🔧 أدوات التطوير
+Live Server
+لتشغيل خادم تطوير محلي:
+
+npm run dev
+بناء المشروع
+لبناء المشروع للإنتاج:
+
+npm run build
+معاينة الإنتاج
+لمعاينة الإصدار المنتج:
+
+npm run preview
+تحليل الأداء
+لتحليل أداء المشروع:
+
+npm run analyze
+🧪 الاختبار
+أنواع الاختبارات
+اختبارات الوحدة - لاختبار الوظائف الفردية
+اختبارات التكامل - لاختبار تفاعل المكونات
+اختبارات الواجهة - لاختبار تجربة المستخدم
+تشغيل الاختبارات
+npm test
+اختبارات محددة
+# اختبارات الوحدة
+npm run test:unit
+
+# اختبارات التكامل
+npm run test:integration
+
+# اختبارات الواجهة
+npm run test:e2e
+📈 الأداء
+تحسين التحميل
+تقليل حجم الملفات
+
+ضغط الصور
+تقليل CSS/JS
+استخدام التخزين المؤقت
+تحسين الصور
+
+<picture>
+  <source srcset="image.webp" type="image/webp">
+  <source srcset="image.jpg" type="image/jpeg">
+  <img src="image.jpg" alt="وصف الصورة">
+</picture>
+استخدام التخزين المؤقت
+
+// تخزين البيانات محليًا
+localStorage.setItem('key', JSON.stringify(data));
+const data = JSON.parse(localStorage.getItem('key'));
+تحليل الأداء
+استخدم الأدوات التالية:
+
+Lighthouse - في أدوات المطور في Chrome
+WebPageTest - https://www.webpagetest.org/
+GTmetrix - https://gtmetrix.com/
+🔐 الأمان
+أفضل الممارسات
+التحقق من صحة البيانات
+
+function validateEmail(email) {
+  const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  return re.test(email);
+}
+حماية XSS
+
+function escapeHtml(text) {
+  const div = document.createElement('div');
+  div.textContent = text;
+  return div.innerHTML;
+}
+حماية CSRF
+
+استخدام tokens للنماذج
+التحقق من مصدر الطلبات
+تحديث التبعيات
+# التحقق من التحديثات
+npm outdated
+
+# تحديث التبعيات
+npm update
+
+# فحص الثغرات
+npm audit
+npm audit fix
+🚀 النشر
+النشر المحلي
+بناء المشروع
+
+npm run build:prod
+تشغيل الخادم
+
+node server.js
+النشر على الخادم
+إعداد الخادم
+
+تثبيت Node.js
+تكوين nginx/apache
+إعداد SSL
+نشر الملفات
+
+# نسخ الملفات إلى الخادم
+scp -r dist/ user@server:/var/www/restaurant
+
+# أو استخدام أدوات النشر
+npm run deploy
+إعداد CI/CD
+إنشاء ملف .github/workflows/deploy.yml:
+
+name: Deploy
+on:
+  push:
+    branches: [main]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - name: Setup Node.js
+        uses: actions/setup-node@v2
+        with:
+          node-version: '14'
+      - name: Install dependencies
+        run: npm install
+      - name: Build
+        run: npm run build:prod
+      - name: Deploy
+        run: npm run deploy
+📊 المراقبة والتحليل
+تتبع الأخطاء
+استخدم أدوات مثل:
+
+Sentry - لتتبع الأخطاء في الوقت الحقيقي
+LogRocket - لتسجيل جلسات المستخدم
+تحليلات الويب
+Google Analytics - لتتبع الزوار والسلوك
+Hotjar - لتحليل تجربة المستخدم
+أداء الخادم
+New Relic - لمراقبة أداء الخادم
+Datadog - للتحليلات المتقدمة
+🤝 المساهمة
+عملية المساهمة
+استنساخ المستودع
+
+git clone https://github.com/restaurant-app/restaurant-app.git
+إنشاء فرع جديد
+
+git checkout -b feature/new-feature
+تنفيذ التغييرات
+
+كتابة الكود
+إضافة الاختبارات
+تحديث التوثيق
+اختبار التغييرات
+
+npm test
+npm run build
+تأكيد التغييرات
+
+git add .
+git commit -m "Add new feature"
+رفع التغييرات
+
+git push origin feature/new-feature
+إنشاء Pull Request
+
+إرشادات المراجعة
+اتبع إرشادات البرمجة
+أضف اختبارات مناسبة
+حدث التوثيق
+تأكد من عدم كسر الوظائف الحالية
+📚 الموارد
+التوثيق المرجعي
+MDN Web Docs - https://developer.mozilla.org/
+CSS Tricks - https://css-tricks.com/
+JavaScript.info - https://javascript.info/
+أدوات مفيدة
+Can I Use - https://caniuse.com/
+Browserlist - https://browserl.ist/
+Regex Tester - https://regex101.com/
+مجتمع التطوير
+Stack Overflow - https://stackoverflow.com/
+GitHub Discussions - https://github.com/
+Dev.to - https://dev.to/
+📞 الدعم
+لأي استفسارات أو مساعدة في التطوير، يرجى التواصل مع:
+
+البريد الإلكتروني: dev-support@restaurant.com
+GitHub Issues: https://github.com/restaurant-app/restaurant-app/issues
+Discord: https://discord.gg/restaurant-app
+© 2025 مطعمك. جميع الحقوق محفوظة.
+

@@ -1,0 +1,592 @@
+/* ملف تنسيقات الألوان */
+
+/* الألوان الأساسية للتطبيق */
+:root {
+    /* ألوان العلامة التجارية */
+    --primary-color: #e74c3c;
+    --primary-dark: #c0392b;
+    --primary-light: #ff6b6b;
+    
+    --secondary-color: #3498db;
+    --secondary-dark: #2980b9;
+    --secondary-light: #5dade2;
+    
+    --accent-color: #27ae60;
+    --accent-dark: #229954;
+    --accent-light: #58d68d;
+    
+    /* ألوان الرمادية */
+    --gray-50: #f9f9f9;
+    --gray-100: #f5f5f5;
+    --gray-200: #eeeeee;
+    --gray-300: #e0e0e0;
+    --gray-400: #bdbdbd;
+    --gray-500: #9e9e9e;
+    --gray-600: #757575;
+    --gray-700: #616161;
+    --gray-800: #424242;
+    --gray-900: #212121;
+    
+    /* ألوان النجاح والتحذير والخطأ */
+    --success-color: #27ae60;
+    --success-dark: #229954;
+    --success-light: #58d68d;
+    
+    --warning-color: #f39c12;
+    --warning-dark: #d68910;
+    --warning-light: #f8c471;
+    
+    --error-color: #e74c3c;
+    --error-dark: #c0392b;
+    --error-light: #ec7063;
+    
+    --info-color: #3498db;
+    --info-dark: #2980b9;
+    --info-light: #5dade2;
+    
+    /* ألوان الخلفيات */
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8f9fa;
+    --bg-dark: #343a40;
+    --bg-light: #f8f9fa;
+    
+    /* ألوان النصوص */
+    --text-primary: #212529;
+    --text-secondary: #6c757d;
+    --text-muted: #6c757d;
+    --text-light: #f8f9fa;
+    --text-dark: #212529;
+    --text-white: #ffffff;
+    
+    /* ألوان الحدود */
+    --border-color: #dee2e6;
+    --border-light: #e9ecef;
+    --border-dark: #adb5bd;
+    
+    /* ألوان الشفافية */
+    --overlay-dark: rgba(0, 0, 0, 0.5);
+    --overlay-light: rgba(255, 255, 255, 0.8);
+    --shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* كلاسات الألوان الأساسية */
+.bg-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.bg-primary-dark {
+    background-color: var(--primary-dark) !important;
+}
+
+.bg-primary-light {
+    background-color: var(--primary-light) !important;
+}
+
+.bg-secondary {
+    background-color: var(--secondary-color) !important;
+}
+
+.bg-secondary-dark {
+    background-color: var(--secondary-dark) !important;
+}
+
+.bg-secondary-light {
+    background-color: var(--secondary-light) !important;
+}
+
+.bg-accent {
+    background-color: var(--accent-color) !important;
+}
+
+.bg-accent-dark {
+    background-color: var(--accent-dark) !important;
+}
+
+.bg-accent-light {
+    background-color: var(--accent-light) !important;
+}
+
+.bg-success {
+    background-color: var(--success-color) !important;
+}
+
+.bg-success-dark {
+    background-color: var(--success-dark) !important;
+}
+
+.bg-success-light {
+    background-color: var(--success-light) !important;
+}
+
+.bg-warning {
+    background-color: var(--warning-color) !important;
+}
+
+.bg-warning-dark {
+    background-color: var(--warning-dark) !important;
+}
+
+.bg-warning-light {
+    background-color: var(--warning-light) !important;
+}
+
+.bg-error {
+    background-color: var(--error-color) !important;
+}
+
+.bg-error-dark {
+    background-color: var(--error-dark) !important;
+}
+
+.bg-error-light {
+    background-color: var(--error-light) !important;
+}
+
+.bg-info {
+    background-color: var(--info-color) !important;
+}
+
+.bg-info-dark {
+    background-color: var(--info-dark) !important;
+}
+
+.bg-info-light {
+    background-color: var(--info-light) !important;
+}
+
+.bg-gray-50 {
+    background-color: var(--gray-50) !important;
+}
+
+.bg-gray-100 {
+    background-color: var(--gray-100) !important;
+}
+
+.bg-gray-200 {
+    background-color: var(--gray-200) !important;
+}
+
+.bg-gray-300 {
+    background-color: var(--gray-300) !important;
+}
+
+.bg-gray-400 {
+    background-color: var(--gray-400) !important;
+}
+
+.bg-gray-500 {
+    background-color: var(--gray-500) !important;
+}
+
+.bg-gray-600 {
+    background-color: var(--gray-600) !important;
+}
+
+.bg-gray-700 {
+    background-color: var(--gray-700) !important;
+}
+
+.bg-gray-800 {
+    background-color: var(--gray-800) !important;
+}
+
+.bg-gray-900 {
+    background-color: var(--gray-900) !important;
+}
+
+/* كلاسات ألوان النصوص */
+.text-primary {
+    color: var(--primary-color) !important;
+}
+
+.text-primary-dark {
+    color: var(--primary-dark) !important;
+}
+
+.text-primary-light {
+    color: var(--primary-light) !important;
+}
+
+.text-secondary {
+    color: var(--secondary-color) !important;
+}
+
+.text-secondary-dark {
+    color: var(--secondary-dark) !important;
+}
+
+.text-secondary-light {
+    color: var(--secondary-light) !important;
+}
+
+.text-accent {
+    color: var(--accent-color) !important;
+}
+
+.text-accent-dark {
+    color: var(--accent-dark) !important;
+}
+
+.text-accent-light {
+    color: var(--accent-light) !important;
+}
+
+.text-success {
+    color: var(--success-color) !important;
+}
+
+.text-success-dark {
+    color: var(--success-dark) !important;
+}
+
+.text-success-light {
+    color: var(--success-light) !important;
+}
+
+.text-warning {
+    color: var(--warning-color) !important;
+}
+
+.text-warning-dark {
+    color: var(--warning-dark) !important;
+}
+
+.text-warning-light {
+    color: var(--warning-light) !important;
+}
+
+.text-error {
+    color: var(--error-color) !important;
+}
+
+.text-error-dark {
+    color: var(--error-dark) !important;
+}
+
+.text-error-light {
+    color: var(--error-light) !important;
+}
+
+.text-info {
+    color: var(--info-color) !important;
+}
+
+.text-info-dark {
+    color: var(--info-dark) !important;
+}
+
+.text-info-light {
+    color: var(--info-light) !important;
+}
+
+.text-gray-50 {
+    color: var(--gray-50) !important;
+}
+
+.text-gray-100 {
+    color: var(--gray-100) !important;
+}
+
+.text-gray-200 {
+    color: var(--gray-200) !important;
+}
+
+.text-gray-300 {
+    color: var(--gray-300) !important;
+}
+
+.text-gray-400 {
+    color: var(--gray-400) !important;
+}
+
+.text-gray-500 {
+    color: var(--gray-500) !important;
+}
+
+.text-gray-600 {
+    color: var(--gray-600) !important;
+}
+
+.text-gray-700 {
+    color: var(--gray-700) !important;
+}
+
+.text-gray-800 {
+    color: var(--gray-800) !important;
+}
+
+.text-gray-900 {
+    color: var(--gray-900) !important;
+}
+
+/* كلاسات ألوان الحدود */
+.border-primary {
+    border-color: var(--primary-color) !important;
+}
+
+.border-primary-dark {
+    border-color: var(--primary-dark) !important;
+}
+
+.border-primary-light {
+    border-color: var(--primary-light) !important;
+}
+
+.border-secondary {
+    border-color: var(--secondary-color) !important;
+}
+
+.border-secondary-dark {
+    border-color: var(--secondary-dark) !important;
+}
+
+.border-secondary-light {
+    border-color: var(--secondary-light) !important;
+}
+
+.border-accent {
+    border-color: var(--accent-color) !important;
+}
+
+.border-accent-dark {
+    border-color: var(--accent-dark) !important;
+}
+
+.border-accent-light {
+    border-color: var(--accent-light) !important;
+}
+
+.border-success {
+    border-color: var(--success-color) !important;
+}
+
+.border-success-dark {
+    border-color: var(--success-dark) !important;
+}
+
+.border-success-light {
+    border-color: var(--success-light) !important;
+}
+
+.border-warning {
+    border-color: var(--warning-color) !important;
+}
+
+.border-warning-dark {
+    border-color: var(--warning-dark) !important;
+}
+
+.border-warning-light {
+    border-color: var(--warning-light) !important;
+}
+
+.border-error {
+    border-color: var(--error-color) !important;
+}
+
+.border-error-dark {
+    border-color: var(--error-dark) !important;
+}
+
+.border-error-light {
+    border-color: var(--error-light) !important;
+}
+
+.border-info {
+    border-color: var(--info-color) !important;
+}
+
+.border-info-dark {
+    border-color: var(--info-dark) !important;
+}
+
+.border-info-light {
+    border-color: var(--info-light) !important;
+}
+
+.border-gray-50 {
+    border-color: var(--gray-50) !important;
+}
+
+.border-gray-100 {
+    border-color: var(--gray-100) !important;
+}
+
+.border-gray-200 {
+    border-color: var(--gray-200) !important;
+}
+
+.border-gray-300 {
+    border-color: var(--gray-300) !important;
+}
+
+.border-gray-400 {
+    border-color: var(--gray-400) !important;
+}
+
+.border-gray-500 {
+    border-color: var(--gray-500) !important;
+}
+
+.border-gray-600 {
+    border-color: var(--gray-600) !important;
+}
+
+.border-gray-700 {
+    border-color: var(--gray-700) !important;
+}
+
+.border-gray-800 {
+    border-color: var(--gray-800) !important;
+}
+
+.border-gray-900 {
+    border-color: var(--gray-900) !important;
+}
+
+/* كلاسات الألوان المتدرّجة */
+.gradient-primary {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark)) !important;
+}
+
+.gradient-secondary {
+    background: linear-gradient(135deg, var(--secondary-color), var(--secondary-dark)) !important;
+}
+
+.gradient-accent {
+    background: linear-gradient(135deg, var(--accent-color), var(--accent-dark)) !important;
+}
+
+.gradient-success {
+    background: linear-gradient(135deg, var(--success-color), var(--success-dark)) !important;
+}
+
+.gradient-warning {
+    background: linear-gradient(135deg, var(--warning-color), var(--warning-dark)) !important;
+}
+
+.gradient-error {
+    background: linear-gradient(135deg, var(--error-color), var(--error-dark)) !important;
+}
+
+.gradient-info {
+    background: linear-gradient(135deg, var(--info-color), var(--info-dark)) !important;
+}
+
+/* كلاسات الألوان الشفافة */
+.bg-primary-transparent {
+    background-color: rgba(231, 76, 60, 0.1) !important;
+}
+
+.bg-secondary-transparent {
+    background-color: rgba(52, 152, 219, 0.1) !important;
+}
+
+.bg-accent-transparent {
+    background-color: rgba(39, 174, 96, 0.1) !important;
+}
+
+.bg-success-transparent {
+    background-color: rgba(39, 174, 96, 0.1) !important;
+}
+
+.bg-warning-transparent {
+    background-color: rgba(243, 156, 18, 0.1) !important;
+}
+
+.bg-error-transparent {
+    background-color: rgba(231, 76, 60, 0.1) !important;
+}
+
+.bg-info-transparent {
+    background-color: rgba(52, 152, 219, 0.1) !important;
+}
+
+/* كلاسات الألوان للعناصر التفاعلية */
+.btn-primary {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+    color: var(--text-white) !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark) !important;
+    border-color: var(--primary-dark) !important;
+}
+
+.btn-primary:focus {
+    box-shadow: 0 0 0 0.2rem rgba(231, 76, 60, 0.25) !important;
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color) !important;
+    border-color: var(--secondary-color) !important;
+    color: var(--text-white) !important;
+}
+
+.btn-secondary:hover {
+    background-color: var(--secondary-dark) !important;
+    border-color: var(--secondary-dark) !important;
+}
+
+.btn-secondary:focus {
+    box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25) !important;
+}
+
+.btn-accent {
+    background-color: var(--accent-color) !important;
+    border-color: var(--accent-color) !important;
+    color: var(--text-white) !important;
+}
+
+.btn-accent:hover {
+    background-color: var(--accent-dark) !important;
+    border-color: var(--accent-dark) !important;
+}
+
+.btn-accent:focus {
+    box-shadow: 0 0 0 0.2rem rgba(39, 174, 96, 0.25) !important;
+}
+
+/* كلاسات الألوان للتنبيهات */
+.alert-primary {
+    background-color: rgba(231, 76, 60, 0.1) !important;
+    border-color: var(--primary-color) !important;
+    color: var(--primary-dark) !important;
+}
+
+.alert-secondary {
+    background-color: rgba(52, 152, 219, 0.1) !important;
+    border-color: var(--secondary-color) !important;
+    color: var(--secondary-dark) !important;
+}
+
+.alert-accent {
+    background-color: rgba(39, 174, 96, 0.1) !important;
+    border-color: var(--accent-color) !important;
+    color: var(--accent-dark) !important;
+}
+
+.alert-success {
+    background-color: rgba(39, 174, 96, 0.1) !important;
+    border-color: var(--success-color) !important;
+    color: var(--success-dark) !important;
+}
+
+.alert-warning {
+    background-color: rgba(243, 156, 18, 0.1) !important;
+    border-color: var(--warning-color) !important;
+    color: var(--warning-dark) !important;
+}
+
+.alert-error {
+    background-color: rgba(231, 76, 60, 0.1) !important;
+    border-color: var(--error-color) !important;
+    color: var(--error-dark) !important;
+}
+
+.alert-info {
+    background-color: rgba(52, 152, 219, 0.1) !important;
+    border-color: var(--info-color) !important;
+    color: var(--info-dark) !important;
+}

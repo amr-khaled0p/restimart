@@ -1,0 +1,41 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Live Server",
+            "type": "chrome",
+            "request": "launch",
+            "file": "${workspaceFolder}/index.html",
+            "runtimeArgs": [
+                "--new-window",
+                "--disable-web-security",
+                "--disable-features=CrossSiteDocumentBlockingIfIsolating"
+            ],
+            "env": {
+                "NODE_ENV": "development"
+            },
+            "sourceMaps": true,
+            "webRoot": "${workspaceFolder}",
+            "pathMapping": {
+                "/": "${workspaceFolder}"
+            }
+        },
+        {
+            "name": "Live Server (Production)",
+            "type": "chrome",
+            "request": "launch",
+            "file": "${workspaceFolder}/dist/index.html",
+            "runtimeArgs": [
+                "--new-window"
+            ],
+            "env": {
+                "NODE_ENV": "production"
+            },
+            "sourceMaps": false,
+            "webRoot": "${workspaceFolder}/dist",
+            "pathMapping": {
+                "/": "${workspaceFolder}/dist"
+            }
+        }
+    ]
+}

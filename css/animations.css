@@ -1,0 +1,628 @@
+/* ملف تنسيقات العناصر المتحركة */
+
+/* رسوم متحركة عامة */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes zoomOut {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInDown {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-20px);
+    }
+    60% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes shake {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    10%, 30%, 50%, 70%, 90% {
+        transform: translateX(-10px);
+    }
+    20%, 40%, 60%, 80% {
+        transform: translateX(10px);
+    }
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes flip {
+    0% {
+        transform: perspective(400px) rotateY(0);
+        animation-timing-function: ease-out;
+    }
+    40% {
+        transform: perspective(400px) translateZ(150px) rotateY(170deg);
+        animation-timing-function: ease-out;
+    }
+    50% {
+        transform: perspective(400px) translateZ(150px) rotateY(190deg) scale(1);
+        animation-timing-function: ease-in;
+    }
+    80% {
+        transform: perspective(400px) rotateY(360deg) scale(0.95);
+        animation-timing-function: ease-in;
+    }
+    100% {
+        transform: perspective(400px) scale(1);
+        animation-timing-function: ease-in;
+    }
+}
+
+@keyframes swing {
+    20% {
+        transform: rotate(15deg);
+    }
+    40% {
+        transform: rotate(-10deg);
+    }
+    60% {
+        transform: rotate(5deg);
+    }
+    80% {
+        transform: rotate(-5deg);
+    }
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+@keyframes tada {
+    0% {
+        transform: scale(1);
+    }
+    10%, 20% {
+        transform: scale(0.9) rotate(-3deg);
+    }
+    30%, 50%, 70%, 90% {
+        transform: scale(1.1) rotate(3deg);
+    }
+    40%, 60%, 80% {
+        transform: scale(1.1) rotate(-3deg);
+    }
+    100% {
+        transform: scale(1) rotate(0);
+    }
+}
+
+@keyframes wobble {
+    0% {
+        transform: translateX(0%);
+    }
+    15% {
+        transform: translateX(-25%) rotate(-5deg);
+    }
+    30% {
+        transform: translateX(20%) rotate(3deg);
+    }
+    45% {
+        transform: translateX(-15%) rotate(-3deg);
+    }
+    60% {
+        transform: translateX(10%) rotate(2deg);
+    }
+    75% {
+        transform: translateX(-5%) rotate(-1deg);
+    }
+    100% {
+        transform: translateX(0%);
+    }
+}
+
+@keyframes jello {
+    0%, 100% {
+        transform: scale(1, 1);
+    }
+    30% {
+        transform: scale(1.25, 0.75);
+    }
+    40% {
+        transform: scale(0.75, 1.25);
+    }
+    50% {
+        transform: scale(1.15, 0.85);
+    }
+    65% {
+        transform: scale(0.95, 1.05);
+    }
+    75% {
+        transform: scale(1.05, 0.95);
+    }
+}
+
+@keyframes heartBeat {
+    0% {
+        transform: scale(1);
+    }
+    14% {
+        transform: scale(1.3);
+    }
+    28% {
+        transform: scale(1);
+    }
+    42% {
+        transform: scale(1.3);
+    }
+    70% {
+        transform: scale(1);
+    }
+}
+
+/* كلاسات الرسوم المتحركة */
+.animate-fade-in {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.5s ease forwards;
+}
+
+.animate-fade-in-down {
+    animation: fadeInDown 0.5s ease forwards;
+}
+
+.animate-fade-in-left {
+    animation: fadeInLeft 0.5s ease forwards;
+}
+
+.animate-fade-in-right {
+    animation: fadeInRight 0.5s ease forwards;
+}
+
+.animate-zoom-in {
+    animation: zoomIn 0.5s ease forwards;
+}
+
+.animate-zoom-out {
+    animation: zoomOut 0.5s ease forwards;
+}
+
+.animate-slide-in-up {
+    animation: slideInUp 0.5s ease forwards;
+}
+
+.animate-slide-in-down {
+    animation: slideInDown 0.5s ease forwards;
+}
+
+.animate-slide-in-left {
+    animation: slideInLeft 0.5s ease forwards;
+}
+
+.animate-slide-in-right {
+    animation: slideInRight 0.5s ease forwards;
+}
+
+.animate-bounce {
+    animation: bounce 1s ease infinite;
+}
+
+.animate-pulse {
+    animation: pulse 2s ease infinite;
+}
+
+.animate-shake {
+    animation: shake 0.5s ease;
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+.animate-flip {
+    animation: flip 1s ease;
+}
+
+.animate-swing {
+    animation: swing 1s ease;
+    transform-origin: top center;
+}
+
+.animate-tada {
+    animation: tada 1s ease;
+}
+
+.animate-wobble {
+    animation: wobble 1s ease;
+}
+
+.animate-jello {
+    animation: jello 1s ease;
+}
+
+.animate-heart-beat {
+    animation: heartBeat 1.5s ease infinite;
+}
+
+/* رسوم متحركة للتأخير */
+.animate-delay-1 {
+    animation-delay: 0.1s;
+}
+
+.animate-delay-2 {
+    animation-delay: 0.2s;
+}
+
+.animate-delay-3 {
+    animation-delay: 0.3s;
+}
+
+.animate-delay-4 {
+    animation-delay: 0.4s;
+}
+
+.animate-delay-5 {
+    animation-delay: 0.5s;
+}
+
+.animate-delay-6 {
+    animation-delay: 0.6s;
+}
+
+.animate-delay-7 {
+    animation-delay: 0.7s;
+}
+
+.animate-delay-8 {
+    animation-delay: 0.8s;
+}
+
+.animate-delay-9 {
+    animation-delay: 0.9s;
+}
+
+.animate-delay-10 {
+    animation-delay: 1s;
+}
+
+/* رسوم متحركة للمدة */
+.animate-duration-1 {
+    animation-duration: 0.1s;
+}
+
+.animate-duration-2 {
+    animation-duration: 0.2s;
+}
+
+.animate-duration-3 {
+    animation-duration: 0.3s;
+}
+
+.animate-duration-4 {
+    animation-duration: 0.4s;
+}
+
+.animate-duration-5 {
+    animation-duration: 0.5s;
+}
+
+.animate-duration-6 {
+    animation-duration: 0.6s;
+}
+
+.animate-duration-7 {
+    animation-duration: 0.7s;
+}
+
+.animate-duration-8 {
+    animation-duration: 0.8s;
+}
+
+.animate-duration-9 {
+    animation-duration: 0.9s;
+}
+
+.animate-duration-10 {
+    animation-duration: 1s;
+}
+
+/* رسوم متحركة للتكرار */
+.animate-infinite {
+    animation-iteration-count: infinite;
+}
+
+.animate-repeat-1 {
+    animation-iteration-count: 1;
+}
+
+.animate-repeat-2 {
+    animation-iteration-count: 2;
+}
+
+.animate-repeat-3 {
+    animation-iteration-count: 3;
+}
+
+.animate-repeat-4 {
+    animation-iteration-count: 4;
+}
+
+.animate-repeat-5 {
+    animation-iteration-count: 5;
+}
+
+/* رسوم متحركة للت_timing */
+.animate-ease {
+    animation-timing-function: ease;
+}
+
+.animate-ease-in {
+    animation-timing-function: ease-in;
+}
+
+.animate-ease-out {
+    animation-timing-function: ease-out;
+}
+
+.animate-ease-in-out {
+    animation-timing-function: ease-in-out;
+}
+
+.animate-linear {
+    animation-timing-function: linear;
+}
+
+/* رسوم متحركة للعناصر الخاصة */
+.hero-animate {
+    animation: fadeInDown 1s ease 0.3s both;
+}
+
+.buttons-animate {
+    animation: fadeInUp 1s ease 0.6s both;
+}
+
+.service-animate {
+    animation: fadeInUp 0.5s ease;
+}
+
+.menu-animate {
+    animation: zoomIn 0.5s ease;
+}
+
+.team-animate {
+    animation: fadeIn 0.5s ease;
+}
+
+/* رسوم متحركة للتمرير */
+.scroll-animate {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.scroll-animate.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* رسوم متحركة للعناصر عند التحميل */
+.preload-animate {
+    opacity: 0;
+    transform: scale(0.95);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.preload-animate.loaded {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* رسوم متحركة للعناصر عند التفاعل */
+.hover-animate {
+    transition: all 0.3s ease;
+}
+
+.hover-animate:hover {
+    transform: translateY(-5px);
+}
+
+.click-animate {
+    transition: all 0.2s ease;
+}
+
+.click-animate:active {
+    transform: scale(0.98);
+}
+
+/* رسوم متحركة للعناصر عند التركيز */
+.focus-animate {
+    transition: all 0.3s ease;
+}
+
+.focus-animate:focus {
+    transform: scale(1.02);
+    box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.3);
+}
+
+/* رسوم متحركة للعناصر عند السحب */
+.drag-animate {
+    transition: all 0.3s ease;
+}
+
+.drag-animate.dragging {
+    opacity: 0.8;
+    transform: rotate(3deg);
+}
+
+.drop-animate {
+    transition: all 0.3s ease;
+}
+
+.drop-animate.active {
+    background-color: rgba(231, 76, 60, 0.1);
+    border-color: #e74c3c;
+}
+
+/* رسوم متحركة للعناصر عند التحديث */
+.update-animate {
+    animation: pulse 1s ease;
+}
+
+/* رسوم متحركة للعناصر عند الإضافة */
+.add-animate {
+    animation: zoomIn 0.3s ease;
+}
+
+/* رسوم متحركة للعناصر عند الإزالة */
+.remove-animate {
+    animation: zoomOut 0.3s ease;
+}
+
+/* رسوم متحركة للعناصر عند التبديل */
+.toggle-animate {
+    transition: all 0.3s ease;
+}
+
+.toggle-animate.active {
+    transform: rotate(180deg);
+}
+
+/* رسوم متحركة للعناصر عند التغيير */
+.change-animate {
+    transition: all 0.5s ease;
+}
+
+.change-animate.changing {
+    transform: scale(1.1);
+}

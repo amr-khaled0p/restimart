@@ -1,0 +1,269 @@
+التوثيق التقني لتطبيق مطعمك
+هذا الدليل يوفر تفاصيل تقنية متقدمة حول تطبيق مطعمك.
+
+🏗️ البنية التقنية
+التقنيات المستخدمة
+HTML5 - هيكلية الصفحات
+CSS3 - التنسيقات والتصميم
+JavaScript ES6+ - التفاعلية والوظائف
+Node.js - الخادم المحلي
+npm - إدارة التبعيات
+المكتبات الخارجية
+Font Awesome - الأيقونات
+Google Fonts - الخطوط
+Live Server - الخادم المحلي (تطوير)
+📁 هيكل المجلدات التفصيلي
+restaurant-app/
+├── css/
+│   ├── main.css          # التنسيقات الرئيسية
+│   ├── style.css         # التنسيقات الأساسية
+│   ├── auth.css          # تنسيقات التسجيل والدخول
+│   ├── menu.css          # تنسيقات القائمة
+│   ├── order.css         # تنسيقات الطلبات
+│   ├── contact.css       # تنسيقات الاتصال
+│   ├── tracking.css      # تنسيقات التتبع
+│   ├── about.css         # تنسيقات من نحن
+│   ├── privacy.css       # تنسيقات الخصوصية
+│   ├── components.css    # تنسيقات المكونات المشتركة
+│   ├── print.css         # تنسيقات الطباعة
+│   ├── mobile.css        # تنسيقات الأجهزة المحمولة
+│   ├── accessibility.css # تنسيقات الوصول
+│   ├── custom.css        # تنسيقات مخصصة
+│   ├── colors.css        # نظام الألوان
+│   ├── interactive.css   # عناصر تفاعلية
+│   ├── animations.css    # الرسوم المتحركة
+│   └── responsive.css    # التنسيقات المستجيبة
+│
+├── js/
+│   ├── app.js            # ملف JavaScript الرئيسي
+│   ├── main.js           # وظائف الصفحة الرئيسية
+│   ├── auth.js           # نظام التسجيل والدخول
+│   ├── menu.js           # إدارة قائمة الطعام
+│   ├── order.js          # نظام الطلبات
+│   ├── contact.js        # نموذج الاتصال
+│   ├── tracking.js       # تتبع الطلبات
+│   ├── about.js          # صفحة من نحن
+│   ├── privacy.js        # صفحة الخصوصية
+│   ├── config.js         # إعدادات التطبيق
+│   └── utils.js          # الأدوات المساعدة
+│
+├── assets/               # الصور والأصول الثابتة
+├── components/           # المكونات القابلة لإعادة الاستخدام
+├── docs/                 # التوثيق
+├── build-tools/          # أدوات البناء والنشر
+│   ├── build.js          # أداة بناء المشروع
+│   ├── build-prod.js     # بناء للإنتاج
+│   ├── optimize.js       # تحسين الملفات
+│   ├── deploy.js         # نظام النشر
+│   └── performance.js    # تحليل الأداء
+│
+├── dist/                 # الملفات المنتجة (يتم إنشاؤه تلقائيًا)
+├── .vscode/              # تكوينات VS Code
+│   ├── settings.json     # إعدادات المحرر
+│   ├── extensions.json   # توصيات الإضافات
+│   └── launch.json       # تكوينات التشغيل
+│
+├── .gitignore            # ملفات مستبعدة من Git
+├── .editorconfig         # تكوينات التحرير
+├── .babelrc              # تكوين Babel
+├── .eslintrc.json        # تكوين ESLint
+├── .prettierrc           # تكوين Prettier
+├── .stylelintrc.json     # تكوين Stylelint
+├── package.json          # تكوين الباقة
+├── package-lock.json     # تثبيت التبعيات
+├── webpack.config.js     # تكوين Webpack
+├── server-config.json    # تكوين الخادم
+├── server.js             # خادم Node.js محلي
+├── README.md             # ملف الوصف الرئيسي
+└── LICENSE               # ترخيص المشروع
+🎨 نظام الألوان
+الألوان الأساسية
+:root {
+  --primary-color: #e74c3c;    /* اللون الأساسي (أحمر) */
+  --secondary-color: #3498db;  /* اللون الثانوي (أزرق) */
+  --accent-color: #27ae60;     /* لون التمييز (أخضر) */
+  --text-primary: #212529;     /* نص أساسي */
+  --text-secondary: #6c757d;   /* نص ثانوي */
+  --bg-primary: #ffffff;       /* خلفية أساسية */
+  --bg-secondary: #f8f9fa;     /* خلفية ثانوية */
+}
+نظام الشبكة
+الحاوية: 1200px كحد أقصى
+الهوامش: 20px على الجوانب
+الشبكة: CSS Grid و Flexbox
+نقاط الكسر:
+صغير: < 576px
+متوسط: 576px - 768px
+كبير: 768px - 992px
+كبير جداً: > 992px
+📱 التصميم المستجيب
+نقاط الكسر
+/* أجهزة الجوال الصغيرة */
+@media (max-width: 575.98px) { }
+
+/* أجهزة الجوال */
+@media (min-width: 576px) and (max-width: 767.98px) { }
+
+/* الأجهزة اللوحية */
+@media (min-width: 768px) and (max-width: 991.98px) { }
+
+/* الأجهزة الكبيرة */
+@media (min-width: 992px) { }
+⚡ الأداء
+استراتيجيات التحسين
+تقليل طلبات HTTP
+
+دمج ملفات CSS/JS
+استخدام الرموز بدلاً من الصور
+تحميل الكود الكسول
+تحسين الصور
+
+استخدام تنسيقات حديثة (WebP)
+تحميل الصور التدريجي
+تحسين الحجم حسب الجهاز
+التخزين المؤقت
+
+Cache-Control headers
+ETags
+Local Storage
+تحسين JavaScript
+
+تقليل إعادة التشكيل
+تحسين أحداث التمرير
+استخدام Web Workers للعمليات الثقيلة
+مقاييس الأداء
+وقت التحميل: < 3 ثواني
+First Contentful Paint: < 1.8 ثانية
+Time to Interactive: < 3.8 ثانية
+حجم الصفحة: < 2MB
+🔧 أدوات التطوير
+VS Code Extensions
+Live Server - خادم محلي مباشر
+Auto Rename Tag - إعادة تسمية العلامات تلقائيًا
+Path Intellisense - إكمال المسارات تلقائيًا
+Prettier - تنسيق الكود
+ESLint - فحص الأخطاء
+Stylelint - فحص CSS
+أوامر التطوير
+# تطوير محلي
+npm run dev
+
+# بناء للإنتاج
+npm run build:prod
+
+# تحليل الأداء
+node build-tools/performance.js
+
+# تحسين الملفات
+node build-tools/optimize.js
+
+# نشر التطبيق
+node build-tools/deploy.js
+🧪 الاختبار
+أنواع الاختبار
+اختبار الوحدة - لكل وظيفة منفصلة
+اختبار التكامل - بين المكونات
+اختبار الواجهة - تفاعل المستخدم
+اختبار الأداء - سرعة التحميل
+اختبار الأمان - نقاط الضعف
+أدوات الاختبار
+Jest - اختبار الوحدة
+Cypress - اختبار الواجهة
+Lighthouse - اختبار الأداء
+ESLint - فحص الكود
+Stylelint - فحص CSS
+🔒 الأمان
+أفضل الممارسات
+Content Security Policy
+
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+X-Frame-Options
+
+<meta http-equiv="X-Frame-Options" content="DENY">
+X-Content-Type-Options
+
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+Referrer-Policy
+
+<meta name="referrer" content="no-referrer">
+حماية JavaScript
+// تجنب eval() و Function()
+// تحقق من صحة البيانات المدخلة
+// استخدم encodeURIComponent() للبيانات الخارجية
+// تنفيذ SameSite للـ cookies
+🌍 الوصول العالمي (Accessibility)
+معايير WCAG
+Perceivable - المعلومات قابلة للإدراك
+Operable - الواجهة قابلة للتشغيل
+Understandable - المحتوى قابل للفهم
+Robust - المحتوى قوي وموثوق
+تقنيات الوصول
+<!-- عناصر landmark -->
+<main role="main">
+<nav role="navigation">
+<footer role="contentinfo">
+
+<!-- نص بديل للصور -->
+<img src="food.jpg" alt="برجر لحم مشوي مع خضار طازجة">
+
+<!-- تسميات للنماذج -->
+<label for="email">البريد الإلكتروني</label>
+<input type="email" id="email">
+
+<!-- ترتيب التبويب المنطقي -->
+<button tabindex="0">زر قابل للتركيز</button>
+🚀 النشر والتطوير المستمر
+CI/CD Pipeline
+الدمج التلقائي - عند إرسال pull request
+الاختبار التلقائي - فحص الكود والاختبارات
+البناء التلقائي - إنشاء نسخة جديدة
+النشر التلقائي - إلى بيئة الاختبار
+الموافقة اليدوية - للنشر في الإنتاج
+مراقبة الأداء
+Application Performance Monitoring (APM)
+Real User Monitoring (RUM)
+Error Tracking
+Uptime Monitoring
+📊 التحليلات
+Google Analytics
+// تتبع الصفحات
+gtag('config', 'GA_MEASUREMENT_ID', {
+  page_title: document.title,
+  page_location: window.location.href
+});
+
+// تتبع الأحداث
+gtag('event', 'click', {
+  event_category: 'button',
+  event_label: 'menu_item'
+});
+أدوات التحليل المخصصة
+أداء الصفحة - وقت التحميل والتفاعل
+سلوك المستخدم - النقرات والتمرير
+أخطاء JavaScript - تتبع الأعطال
+استخدام API - طلبات النجاح والفشل
+🆘 استكشاف الأخطاء وإصلاحها
+مشاكل شائعة
+صفحات لا تحمّل
+
+التحقق من مسار الملفات
+فحص وحدة التحكم في المتصفح
+التأكد من تشغيل الخادم
+تنسيق غير صحيح
+
+التحقق من ترتيب ملفات CSS
+فحص أخطاء التنسيق
+التأكد من دعم المتصفح
+وظائف JavaScript لا تعمل
+
+فحص أخطاء وحدة التحكم
+التحقق من تحميل الملفات
+التأكد من التوافق مع المتصفح
+أدوات التصحيح
+وحدة تحكم المتصفح - لفحص الأخطاء
+Network tab - لفحص الطلبات
+Elements tab - لفحص HTML/CSS
+Performance tab - لتحليل الأداء
+Accessibility tab - لفحص الوصول
+© 2025 مطعمك. جميع الحقوق محفوظة.
+

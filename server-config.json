@@ -1,0 +1,69 @@
+{
+  "server": {
+    "port": 8080,
+    "host": "localhost",
+    "environment": "development",
+    "cors": {
+      "enabled": true,
+      "origin": "*",
+      "methods": ["GET", "POST", "PUT", "DELETE"],
+      "allowedHeaders": ["Content-Type", "Authorization"]
+    }
+  },
+  "database": {
+    "host": "localhost",
+    "port": 27017,
+    "name": "restaurant_db",
+    "username": "",
+    "password": ""
+  },
+  "security": {
+    "jwtSecret": "restaurant_app_secret_key",
+    "saltRounds": 10,
+    "sessionTimeout": 3600000
+  },
+  "api": {
+    "version": "v1",
+    "basePath": "/api",
+    "rateLimit": {
+      "windowMs": 900000,
+      "max": 100
+    }
+  },
+  "storage": {
+    "uploads": "./uploads",
+    "temp": "./temp",
+    "maxFileSize": "10MB"
+  },
+  "email": {
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "secure": false,
+    "auth": {
+      "user": "restaurant@example.com",
+      "pass": "password"
+    }
+  },
+  "payment": {
+    "provider": "stripe",
+    "publicKey": "pk_test_...",
+    "secretKey": "sk_test_..."
+  },
+  "logging": {
+    "level": "info",
+    "file": "./logs/app.log",
+    "maxSize": "10MB",
+    "maxFiles": "7d"
+  },
+  "cache": {
+    "enabled": true,
+    "ttl": 300,
+    "maxItems": 1000
+  },
+  "features": {
+    "notifications": true,
+    "analytics": true,
+    "reviews": true,
+    "loyaltyProgram": true
+  }
+}
